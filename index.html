@@ -2,92 +2,153 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>LARGEBUCK$ Coffee</title>
- 	<!-- below is a google font, go to https://www.google.com/fonts to get yours! -->
-	<link href='https://fonts.googleapis.com/css?family=Holtwood+One+SC' rel='stylesheet' type='text/css'>
-	<link id="mainStylesheet" rel="stylesheet" href="css/default.css">
+    <title>LARGEBUCK$ Coffee - Daily Special</title>
+    <link href='https://fonts.googleapis.com/css?family=Holtwood+One+SC' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="css/default.css">
     <style>
-	
-        html {background-color:#FF7518;}
+        html { background-color: #FF7518; }
 
-		.masthead{
-			font-family: 'Holtwood One SC', serif; /* required for google font */
-			font-size:3em;
-		}
-	
-		#logo{
-			float:right;
-			display:inline-block;
-			padding:2px;
-			max-width:100px; /* actual size of image */
-			width:20%; /* approximate size taken on screen in maximum view */
-		}
-	
-		#coffee {
-			float:left;
-			display:inline-block;
-			padding:20px;
-			max-width:300px; /* best if actual size of image */
-			width:33%; /* approximate size taken on screen in maximum view */
-		}
+        .masthead {
+            font-family: 'Holtwood One SC', serif;
+            font-size: 3em;
+        }
 
-        h3.slogan{
-           font-style:italic;
+        #logo {
+            float: right;
+            display: inline-block;
+            padding: 2px;
+            max-width: 100px;
+            width: 20%;
+        }
+
+        #coffee-img {
+            float: left;
+            display: inline-block;
+            padding: 20px;
+            max-width: 300px;
+            width: 33%;
+        }
+
+        h3.slogan {
+            font-style: italic;
+        }
+
+        #day-nav-section {
+            background-color: rgba(0, 0, 0, 0.15);
+            padding: 8px 0;
+            margin: 0 -20px;
+            text-align: center;
+        }
+
+        #day-nav {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #day-nav li {
+            display: inline-block;
+            margin: 0 4px;
+        }
+
+        #day-nav a {
+            display: inline-block;
+            padding: 5px 12px;
+            background-color: rgba(255, 255, 255, 0.25);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        #day-nav a:hover {
+            background-color: rgba(255, 255, 255, 0.5);
+            color: #333;
+        }
+
+        #day-nav a.active-day {
+            background-color: #fff;
+            color: #333;
+        }
+
+        #daily-heading {
+            font-size: 1.4em;
+            margin: 15px 10px 5px;
+            color: #333;
+        }
+
+        .about-section {
+            background-color: #f9f9f9;
+            border-left: 4px solid #ccc;
+            padding: 10px 15px;
+            margin: 15px 10px;
+            font-size: 0.9em;
+            color: #555;
+            clear: both;
+        }
+
+        .about-section strong {
+            display: block;
+            margin-bottom: 4px;
+            color: #333;
         }
     </style>
 </head>
 <body>
-	<header>
-	    <img src="images/largebucks-logo.jpg" alt="You drink our coffee, we make large bucks!" class="flexible" id="logo">
-		<h1 class="masthead">LARGEBUCK$ COFFEE</h1>
-		<nav>
-			<ul>
-				<li><a href="#">Sample Link</a></li>
-                <li><a href="#">Sample Link</a></li>
-                <li><a href="#">Sample Link</a></li>
-                <li><a href="#">Sample Link</a></li>
-                <li><a href="#">Sample Link</a></li>
-			</ul>
-		</nav>
-	</header>
+    <header>
+        <img src="images/largebucks-logo.jpg" alt="You drink our coffee, we make large bucks!" class="flexible" id="logo">
+        <h1 class="masthead">LARGEBUCK$ COFFEE</h1>
+    </header>
+
+    <nav id="day-nav-section">
+        <ul id="day-nav"></ul>
+    </nav>
+
     <main>
-		 <header><h2 class="slogan">You drink our coffee, we make large bucks!</h2></header>
+        <header><h2 class="slogan">You drink our coffee, we make large bucks!</h2></header>
+
         <p>
-			<img src="images/pumpkin-spice-latte.jpg" alt="Our Pumpkin Spice Latte tastes great on a Fall Day!" id="coffee">
-			<strong>Monday's Coffee Special:</strong> Monday's daily coffee special is <strong>Pumpkin Spice Latte</strong>, 
-			which makes us wish it was always Fall, as this is one of our top sellers!
-		</p>
-		 <p>
-		 	<b>At LargeBuck$ we aspire to: </b>Aesthetic gentrify YOLO McSweeney's typewriter single-origin coffee. Slow-carb hella listicle lomo, Helvetica single-origin 
-			 coffee butcher stumptown. Chambray try-hard church-key mumblecore, tote bag PBR cardigan. Retro Austin Brooklyn, blog Intelligentsia gentrify jean shorts 
-			 sartorial bicycle rights gastropub. Aesthetic wayfarers Pitchfork, tattooed Carles quinoa meh leggings distillery pork belly banjo. Umami cred lumbersexual 
-			 skateboard, pork belly Tumblr vegan letterpress. Fixie bicycle rights butcher chillwave, gluten-free health goth Echo Park locavore whatever.
-		 </p>
-		<p>
-			Gluten-free selfies normcore chillwave. Listicle 90's chambray, seitan cold-pressed try-hard Etsy authentic flexitarian vinyl. 
-			Meditation bespoke freegan, single-origin coffee cred seitan 90's gentrify brunch Williamsburg squid cold-pressed. Brooklyn readymade Tumblr 
-			wayfarers ethical. Biodiesel VHS Godard High Life, tousled Banksy craft beer. Mlkshk direct trade locavore, mumblecore keytar artisan hashtag fap. 
-			Cred cronut Brooklyn, locavore art party small batch PBR semiotics ennui kitsch taxidermy mlkshk stumptown.
-		</p>
-		<p>
-		Polaroid iPhone plaid, Pitchfork Shoreditch paleo. Hashtag keytar chia scenester Pinterest, semiotics tousled food truck. YOLO scenester deep v, 
-			taxidermy paleo quinoa McSweeney's Carles VHS mustache Williamsburg gluten-free readymade cold-pressed. Truffaut Thundercats Schlitz, 
-			listicle organic Brooklyn paleo squid asymmetrical readymade migas gluten-free Austin. Etsy Wes Anderson 8-bit retro, polaroid synth paleo 
-			banh mi before they sold out Vice. Bushwick fap Intelligentsia, whatever Etsy High Life Kickstarter migas retro Banksy YOLO Carles yr raw denim. 
-			Gluten-free fixie taxidermy pop-up, actually Kickstarter flannel put a bird on it master cleanse.
-		</p>
-		<p>
-		Text provided by <a href="http://hipsum.co/" target="_blank">Hipster Ipsum</a>
-		</p>
-     </main>
-	 <footer>
-		<p><small>&copy; 2026 by 
-			YOUR NAME HERE, All Rights Reserved ~ 
-			<a id="html-checker" href="#" target="_blank">Check HTML</a> ~ 
-			<a id="css-checker" href="#"  target="_blank">Check CSS</a></small>
-	   </p>
-	  </footer>
-	<script src="js/main.js"></script>
-	<script src="js/daily-grind.js"></script>
+            <img src="" alt="" id="coffee-img">
+            <strong id="daily-heading">Today's Coffee Special</strong>
+            <span id="daily-description"></span>
+        </p>
+
+        <p id="daily-description2"></p>
+
+        <p>
+            <b>At LargeBuck$ we aspire to: </b>Bring you the finest hand-crafted coffee drinks
+            sourced from single-origin beans around the globe. From our slow-drip house blend
+            to our seasonal specialties, every cup is made with care by our expert baristas.
+            We believe great coffee should fit every mood, every morning, and every moment.
+        </p>
+
+        <p>
+            Stop in any day of the week and discover something new. Our rotating daily specials
+            highlight the best of what we brew, with each drink chosen to match the energy of
+            that day. Whether you need a bold Monday kick-start or a smooth Saturday slow-sip,
+            we have the perfect cup waiting for you.
+        </p>
+
+        <div class="about-section">
+            <strong>About this page, by Vale Amayar</strong>
+            This page shows a different coffee special for each day of the week.
+            The JavaScript uses <code>new Date().getDay()</code> to get today's day and then
+            changes the image, the text, and the background color to match. If you click the
+            day links at the top, it reads <code>?day=N</code> from the URL using
+            <code>URLSearchParams</code> so you can check any day you want. It's all one single page.
+        </div>
+    </main>
+
+    <footer>
+        <p><small>&copy; 2026 by
+            Vale Amayar, All Rights Reserved &mdash;
+            <a id="html-checker" href="#" target="_blank">Check HTML</a> &mdash;
+            <a id="css-checker" href="#" target="_blank">Check CSS</a></small>
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/daily-grind.js"></script>
 </body>
 </html>
